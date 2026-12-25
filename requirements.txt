@@ -1,0 +1,17 @@
+# Streamlit UI
+streamlit>=1.32.0
+streamlit-mic-recorder>=0.0.8
+
+# PDF Extraction
+PyMuPDF>=1.23.0
+
+# Sentence Embeddings & FAISS Vector Store
+sentence-transformers>=2.5.0
+faiss-cpu>=1.8.0
+
+# Google Gemini API
+google-genai>=0.1.0
+
+# Environment variables & utilities
+python-dotenv>=1.0.0
+numpy>=1.24.0

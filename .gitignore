@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables & Secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary & Test Artifacts
+*.tmp
+*.log
+.pytest_cache/
+
+# SQLite Databases & Vector Indices
+database/*.db
+database/*.sqlite3
+faiss_index/
+*.index
+
+# Uploaded/Local PDFs (keep directories, ignore local files)
+data/regulations/*
+!data/regulations/.gitkeep
+data/amendments/*
+!data/amendments/.gitkeep
+data/circulars/*
+!data/circulars/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local diagnostic scripts
+/scratch_probe_models.py
